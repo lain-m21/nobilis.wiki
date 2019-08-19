@@ -10,7 +10,7 @@
 - Recall@k
 - F1@k
 - ROC curve and AUC
-- Offline-CTR (y=1なアイテムをk位までに出せたクエリの割合） ※自前の評価
+- SimulatedCTR (y=1なアイテムをk位までに出せたクエリの割合） ※自前の評価
 
 ## Multi-label <img src="https://latex.codecogs.com/gif.latex?\inline&space;y_i\in[1,2,\cdots]" />の場合
 

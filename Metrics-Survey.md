@@ -25,7 +25,7 @@
 - 順位相関係数
 
 
-#参考
+# 参考
 
 - https://en.wikipedia.org/wiki/Evaluation_measures_(information_retrieval)
 
